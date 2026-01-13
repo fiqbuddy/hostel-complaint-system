@@ -1,0 +1,320 @@
+/* Container */
+.complaints-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f6eaff 0%, #fff4e6 100%);
+  border-radius: 16px;
+}
+
+/* Title */
+.complaints-title {
+  font-size: 2rem;
+  color: #5a189a;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 8px rgba(90, 24, 154, 0.15);
+}
+
+/* Filter buttons */
+.filter-controls {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+  color: #5a189a;
+}
+
+.filter-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+  border-color: #c4b5fd;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #7b2cbf 0%, #ff8e53 100%);
+  border-color: rgba(255, 255, 255, 0.6);
+  color: white;
+  box-shadow: 0 6px 18px rgba(123, 44, 191, 0.3);
+}
+
+/* Messages */
+.loading,
+.error-message,
+.no-complaints {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #fff 0%, #f8e8ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Error */
+.error-message {
+  background: linear-gradient(135deg, #ffe5e5 0%, #ffd1d1 100%);
+  border: 1px solid #ff8b8b;
+  color: #b81d1d;
+  font-weight: 600;
+}
+
+/* Grid */
+.complaints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Complaint Cards */
+.complaint-card {
+  background: linear-gradient(135deg, #ffffffaa 0%, #f3e8ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(118, 75, 162, 0.15);
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(4px);
+}
+
+.complaint-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(118, 75, 162, 0.25);
+}
+
+/* Header */
+.complaint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.complaint-category {
+  font-size: 1.3rem;
+  color: #5a189a;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.status-pending {
+  background: linear-gradient(135deg, #fff1c1 0%, #ffd38b 100%);
+  color: #b45309;
+}
+
+.status-progress {
+  background: linear-gradient(135deg, #dbeafe 0%, #bdd6ff 100%);
+  color: #1e3a8a;
+}
+
+.status-resolved {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  color: #065f46;
+}
+
+/* Details */
+.complaint-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.complaint-details p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.complaint-details strong {
+  color: #5a189a;
+}
+
+.complaint-date {
+  color: #9ca3af;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.card-divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.6);
+  margin: 0.75rem 0;
+}
+
+/* Footer */
+.complaint-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.manage-btn {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #ff8e53 0%, #ffa94d 100%);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(255, 142, 83, 0.3);
+}
+
+.manage-btn:hover {
+  background: linear-gradient(135deg, #ff7f33 0%, #ff9f43 100%);
+  transform: translateY(-2px);
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(30, 22, 54, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #ffffff 0%, #f8e8ff 100%);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 12px 34px rgba(118, 75, 162, 0.25);
+  animation: modal-fade-in 0.3s ease;
+}
+
+@keyframes modal-fade-in {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #5a189a;
+  margin-bottom: 0.5rem;
+}
+
+.modal-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(90, 24, 154, 0.2);
+}
+
+/* Modal Form */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #5a189a;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 2px solid #e2d9f3;
+  background: rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  background: white;
+  border-color: #7b2cbf;
+  box-shadow: 0 0 0 4px rgba(123, 44, 191, 0.2);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.modal-btn-cancel {
+  padding: 0.75rem 1.25rem;
+  background: #e7e7e7;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-btn-cancel:hover {
+  background: #d4d4d4;
+}
+
+.modal-btn-save {
+  padding: 0.75rem 1.25rem;
+  background: linear-gradient(135deg, #7b2cbf 0%, #ff8e53 100%);
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(123, 44, 191, 0.3);
+}
+
+.modal-btn-save:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(123, 44, 191, 0.4);
+}
+
+.modal-btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .complaints-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .complaint-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}
